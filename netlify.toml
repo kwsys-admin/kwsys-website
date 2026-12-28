@@ -4,3 +4,8 @@
 
 [functions]
   node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/product-special-door.html"
+  to = "/products.html"
+  status = 301
