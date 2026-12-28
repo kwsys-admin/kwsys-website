@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>(주)경원에스아이 | 살리는 산업</title>
+<title>(주)경원에스아이 | KICT 품질인정 방화셔터 제조·시공</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
 <style>
 /* ==========================================================================
@@ -72,7 +72,7 @@ nav {
 .hero {
   position: relative;
   padding: 0;
-  background-image: url('images/hero-banner.png');
+  background-image: url('images/hero-banner.webp');
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
@@ -160,6 +160,14 @@ nav {
 
 /* Products Grid ======================================================== */
 .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.product-grid.pg-2 { grid-template-columns: repeat(2, 1fr); }
+.product-grid.pg-4 { grid-template-columns: repeat(4, 1fr); }
+.pg-head { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; margin: 40px 0 22px; padding-bottom: 10px; border-bottom: 2px solid var(--primary); display: inline-block; }
+.pg-head:first-of-type { margin-top: 0; }
+.pg-head span { font-size: 14px; font-weight: 600; color: var(--text-muted); letter-spacing: 0; }
+.pg-note { margin-top: 16px; font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+.pg-note a { color: var(--primary); font-weight: 600; }
+@media (max-width: 1100px) { .product-grid.pg-4 { grid-template-columns: repeat(2, 1fr); } }
 .product-card { background: white; border: 1px solid var(--border); border-radius: 12px; cursor: pointer; transition: all 0.3s; display: flex; flex-direction: column; min-height: 300px; position: relative; overflow: hidden; }
   .product-img { width: 100%; height: 205px; background-size: cover; background-position: center; background-color: var(--surface); flex-shrink: 0; }
   .product-body { padding: 26px 28px; display: flex; flex-direction: column; flex-grow: 1; }
@@ -205,7 +213,7 @@ nav {
 
 /* About ================================================================ */
 .about-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 60px; align-items: center; }
-.about-image { aspect-ratio: 4/3; background-image: url('images/factory.png'); background-size: cover; background-position: center; border-radius: 16px; position: relative; }
+.about-image { aspect-ratio: 4/3; background-image: url('images/factory.webp'); background-size: cover; background-position: center; border-radius: 16px; position: relative; }
 .about-text h2 { font-size: clamp(32px, 4vw, 44px); font-weight: 800; line-height: 1.2; margin: 16px 0 28px; letter-spacing: -0.035em; }
 .about-text p { font-size: 16px; color: #475569; margin-bottom: 20px; line-height: 1.8; }
 .about-text .section-link { margin-top: 12px; }
@@ -428,7 +436,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
   .padded { padding: 52px 0; }
   .contact { padding-top: 56px; padding-bottom: 56px; }
   .section-header { margin-bottom: 36px; }
-  .product-grid { grid-template-columns: 1fr; gap: 12px; }
+  .product-grid, .product-grid.pg-2, .product-grid.pg-4 { grid-template-columns: 1fr; gap: 12px; }
   .product-special { grid-column: auto; flex-direction: column; align-items: flex-start; gap: 16px; padding: 28px; }
   .product-special-content { flex-direction: column; align-items: flex-start; gap: 16px; }
   .cases-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
@@ -455,7 +463,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="(주)경원에스아이">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="(주)경원에스아이 | 살리는 산업">
+<meta property="og:title" content="(주)경원에스아이 | KICT 품질인정 방화셔터 제조·시공">
 <meta property="og:description" content="(주)경원에스아이는 경기도 화성에 공장을 둔 방화셔터·방화스크린셔터 제조 및 시공 전문 기업입니다. KICT 품질인정 5종 보유, 전동셔터·스피드도어·내풍압셔터·오버헤드도어 등 산업용 셔터·도어 시공.">
 <meta property="og:url" content="https://kwsi.co.kr/">
 <script type="application/ld+json">
@@ -520,8 +528,8 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
         <span class="slogan">살리는 산업.</span>
         <span class="company">경원에스아이</span>
       </div>
-      <h1 class="fade-up delay-1">산업용 셔터 · 방화셔터<br>전문 기업</h1>
-      <p class="hero-subtitle fade-up delay-2">화재로부터 생명과 시설을 지키는 방화셔터 전문기업<br>산업용 셔터·도어 시공과 방화셔터 자재 공급까지 함께합니다</p>
+      <h1 class="fade-up delay-1">KICT 품질인정<br>방화셔터 제조·시공</h1>
+      <p class="hero-subtitle fade-up delay-2">철재방화셔터·방화스크린셔터를 경기도 화성 공장에서 직접 제조하고 시공합니다<br>전동셔터·스피드도어 등 산업용 셔터·도어 시공과 방화셔터 자재 공급도 함께합니다</p>
 
       <div class="hero-features fade-up delay-2">
         <div class="hero-feature">
@@ -568,28 +576,25 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
     <div class="section-header">
       <div>
         <div class="section-eyebrow">제품소개 / PRODUCTS</div>
-        <h2 class="section-title">현장의 모든 요구를 해결하는<br>제품 라인업</h2>
+        <h2 class="section-title">방화셔터는 직접 만들고,<br>산업용 셔터·도어는 시공합니다</h2>
       </div>
       <a href="products.html" class="section-link">전체 제품 보기 →</a>
     </div>
-    <h3 style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 22px; padding-bottom: 10px; border-bottom: 2px solid var(--primary); display: inline-block;">주력 제품 <span style="font-size: 14px; font-weight: 600; color: var(--text-muted); letter-spacing: 0;">· 방화셔터</span></h3>
-    <div class="product-grid">
-      <a href="product-fire-shutter.html" class="product-card"><div class="product-img" style="background-image:url('images/fire-shutter.png')"></div><div class="product-body"><div class="product-num">01 / 방화셔터</div><div class="product-name"><span>철재방화셔터</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">화재 차단</span><span class="product-keyword-badge">인정제품</span></div><div class="product-desc">건축물 방화구획을 유지하는 고성능 철재 방화셔터.</div></div></a>
-      <a href="product-fire-screen.html" class="product-card"><div class="product-img" style="background-image:url('images/fire-screen.png')"></div><div class="product-body"><div class="product-num">02 / 방화셔터</div><div class="product-name"><span>방화스크린셔터</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">화재 차단</span><span class="product-keyword-badge">인정제품</span></div><div class="product-desc">공간 활용성과 방화 성능을 동시에 고려한 스크린 셔터.</div></div></a>
+    <h3 class="pg-head">제조·시공 <span>· 인정방화셔터</span></h3>
+    <div class="product-grid pg-2">
+      <a href="product-fire-shutter.html" class="product-card"><div class="product-img" style="background-image:url('images/fire-shutter.webp')"></div><div class="product-body"><div class="product-num">01 / 방화셔터</div><div class="product-name"><span>철재방화셔터</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">화재 차단</span><span class="product-keyword-badge">KW-237 · KW-714</span><span class="product-keyword-badge">방폭 사양</span></div><div class="product-desc">KICT 품질인정 2종. 방폭이 필요한 현장은 방폭모터 사양으로 제작합니다.</div></div></a>
+      <a href="product-fire-screen.html" class="product-card"><div class="product-img" style="background-image:url('images/fire-screen.webp')"></div><div class="product-body"><div class="product-num">02 / 방화셔터</div><div class="product-name"><span>방화스크린셔터</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">화재 차단</span><span class="product-keyword-badge">KW-124 · KW-503 · KW12-8</span><span class="product-keyword-badge">최대 12m</span></div><div class="product-desc">KICT 품질인정 3종. 대형 KW12-8은 최대 12,000×8,500mm까지 인정됩니다.</div></div></a>
     </div>
+    <p class="pg-note">방화셔터 자재(슬랫·가이드레일·셔터박스 등)만 따로 공급받으실 수도 있습니다. <a href="contact-material.html">자재 공급 문의 →</a></p>
 
-    <div style="margin-top: 40px;"><h3 style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 22px; padding-bottom: 10px; border-bottom: 2px solid var(--primary); display: inline-block;">산업용 도어</h3></div>
-    <div class="product-grid">
-      <a href="product-electric.html" class="product-card"><div class="product-img" style="background-image:url('images/electric.png')"></div><div class="product-body"><div class="product-num">01 / 셔터</div><div class="product-name"><span>전동셔터</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">자동 제어</span><span class="product-keyword-badge">출입 보안</span></div><div class="product-desc">효율적인 출입 관리와 보안을 위한 산업용 전동셔터.</div></div></a>
-      <a href="product-wind-resistant.html" class="product-card"><div class="product-img" style="background-image:url('images/al-wind.png')"></div><div class="product-body"><div class="product-num">02 / 셔터</div><div class="product-name"><span>내풍압셔터</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">강풍 대응</span><span class="product-keyword-badge">고내구성</span></div><div class="product-desc">강풍과 외부 압력에 대응하는 고강성 산업용 셔터.</div></div></a>
-      <a href="product-speed-door.html" class="product-card"><div class="product-img" style="background-image:url('images/speed-door.png')"></div><div class="product-body"><div class="product-num">03 / 도어</div><div class="product-name"><span>스피드도어</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">물류 환경</span><span class="product-keyword-badge">작업 효율</span></div><div class="product-desc">빠른 개폐 속도로 작업 효율을 높이는 산업용 도어.</div></div></a>
-      <a href="product-overhead-door.html" class="product-card"><div class="product-img" style="background-image:url('images/overhead-door.png')"></div><div class="product-body"><div class="product-num">04 / 도어</div><div class="product-name"><span>오버헤드도어</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">공간 활용</span><span class="product-keyword-badge">산업용</span></div><div class="product-desc">상부 개폐 방식으로 공간 활용성을 높인 산업용 도어.</div></div></a>
+    <h3 class="pg-head">시공 <span>· 산업용 셔터·도어</span></h3>
+    <div class="product-grid pg-4">
+      <a href="product-electric.html" class="product-card"><div class="product-img" style="background-image:url('images/electric.webp')"></div><div class="product-body"><div class="product-num">01 / 셔터</div><div class="product-name"><span>전동셔터</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">자동 제어</span><span class="product-keyword-badge">출입 보안</span></div><div class="product-desc">효율적인 출입 관리와 보안을 위한 산업용 전동셔터.</div></div></a>
+      <a href="product-wind-resistant.html" class="product-card"><div class="product-img" style="background-image:url('images/al-wind.webp')"></div><div class="product-body"><div class="product-num">02 / 셔터</div><div class="product-name"><span>내풍압셔터</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">강풍 대응</span><span class="product-keyword-badge">고내구성</span></div><div class="product-desc">강풍과 외부 압력에 대응하는 고강성 산업용 셔터.</div></div></a>
+      <a href="product-speed-door.html" class="product-card"><div class="product-img" style="background-image:url('images/speed-door.webp')"></div><div class="product-body"><div class="product-num">03 / 도어</div><div class="product-name"><span>스피드도어</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">물류 환경</span><span class="product-keyword-badge">작업 효율</span></div><div class="product-desc">빠른 개폐 속도로 작업 효율을 높이는 산업용 도어.</div></div></a>
+      <a href="product-overhead-door.html" class="product-card"><div class="product-img" style="background-image:url('images/overhead-door.webp')"></div><div class="product-body"><div class="product-num">04 / 도어</div><div class="product-name"><span>오버헤드도어</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">공간 활용</span><span class="product-keyword-badge">산업용</span></div><div class="product-desc">상부 개폐 방식으로 공간 활용성을 높인 산업용 도어.</div></div></a>
     </div>
-
-    <div style="margin-top: 40px;"><h3 style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 22px; padding-bottom: 10px; border-bottom: 2px solid var(--primary); display: inline-block;">자재 공급</h3></div>
-    <div class="product-grid">
-      <a href="contact-material.html" class="product-card"><div class="product-body"><div class="product-num">자재 / MATERIAL</div><div class="product-name"><span>방화셔터 자재</span><span class="product-arrow">→</span></div><div class="product-keywords"><span class="product-keyword-badge">자재 세트</span><span class="product-keyword-badge">인정 사양</span></div><div class="product-desc">슬랫·가이드레일·셔터박스 등 방화셔터 자재 세트를 공급합니다.</div></div></a>
-    </div>
+    <p class="pg-note">그 외 시공 품목: 스틸 단열 방화셔터(<a href="product-special-door.html">특수도어</a>), AL단열셔터, 스텐파이프셔터, 롤업도어, 웨이브셔터, 수소방폭 웨이브셔터, 도크씰, 방화문 · <a href="products.html">전체 제품 보기 →</a></p>
   </div>
 </section>
 
@@ -600,9 +605,10 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       <a href="cases.html" class="section-link">전체 사례 보기 →</a>
     </div>
     <div class="cases-stats">
-      <div class="cs-stat"><div class="cs-ic">🏢</div><div class="cs-num">5종</div><div class="cs-label">KICT 품질인정</div></div>
-      <div class="cs-stat"><div class="cs-ic">📅</div><div class="cs-num">10년+</div><div class="cs-label">업력</div></div>
-      <div class="cs-stat"><div class="cs-ic">🚚</div><div class="cs-num">전국</div><div class="cs-label">시공 대응</div></div>
+      <a href="about.html#certs" class="cs-stat"><div class="cs-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6L10 11v11c0 10 6 18 14 21 8-3 14-11 14-21V11L24 6z"/><path d="M17 24l5 5 9-10"/></svg></div><div class="cs-num">5종</div><div class="cs-label">KICT 품질인정</div><div class="cs-sub">철재 2종 · 방화스크린 3종</div></a>
+      <a href="records.html" class="cs-stat"><div class="cs-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="32" height="36" rx="3"/><path d="M15 16h18 M15 24h18 M15 32h11"/></svg></div><div class="cs-num">412<small>개 현장</small></div><div class="cs-label">납품실적</div><div class="cs-sub">2023.1 ~ 2026.11</div></a>
+      <a href="about.html" class="cs-stat"><div class="cs-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="30" rx="3"/><path d="M7 19h34 M16 6v8 M32 6v8"/></svg></div><div class="cs-num">2015</div><div class="cs-label">설립</div><div class="cs-sub">경기도 화성 공장</div></a>
+      <a href="guide.html" class="cs-stat"><div class="cs-ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12c-5-4-12-4-17-2v28c5-2 12-2 17 2 5-4 12-4 17-2V10c-5-2-12-2-17 2z"/><path d="M24 12v28"/></svg></div><div class="cs-num">7편</div><div class="cs-label">방화셔터 가이드</div><div class="cs-sub">품질인정 · 차연 · 방폭 등</div></a>
     </div>
     <div class="cs-badges">
       <span class="cs-badge">직접 시공</span>
@@ -610,7 +616,12 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       <span class="cs-badge">빠른 A/S</span>
     </div>
     <div class="cases-grid" id="main-cases-grid">
-      <p style="grid-column: 1/-1; grid-row: 1/3; text-align: center; padding: 80px 20px; color: var(--text-muted);">시공사례를 불러오는 중...</p>
+<!--CASES:START-->
+<a href="cases.html" class="case-item"><div class="case-bg" style="background-image: url('/images/uploads/송파_방화스크린셔터.jpg'); background-size: cover; background-position: center;" role="img" aria-label="송파OO회관 방화스크린셔터 시공 사진"></div><div class="case-overlay"></div><div class="case-info"><div class="case-label">방화스크린셔터</div><div class="case-title">송파OO회관</div><div class="case-meta">2025</div></div></a>
+<a href="cases.html" class="case-item"><div class="case-bg" style="background-image: url('/images/uploads/철재방화셔터_용인.jpg'); background-size: cover; background-position: center;" role="img" aria-label="용인 철재방화셔터 시공 사진"></div><div class="case-overlay"></div><div class="case-info"><div class="case-label">철재방화셔터</div><div class="case-title">용인</div><div class="case-meta">2025</div></div></a>
+<a href="cases.html" class="case-item"><div class="case-bg" style="background-image: url('/images/uploads/스피드도어_군포.jpg'); background-size: cover; background-position: center;" role="img" aria-label="군포OO현장 스피드도어 / 자중형 스피드도어 시공 사진"></div><div class="case-overlay"></div><div class="case-info"><div class="case-label">스피드도어 / 자중형 스피드도어</div><div class="case-title">군포OO현장</div><div class="case-meta">2025</div></div></a>
+<a href="cases.html" class="case-item"><div class="case-bg" style="background-image: url('/images/uploads/롤업도어_시화.jpg'); background-size: cover; background-position: center;" role="img" aria-label="시화OO현장 스피드도어 / 알루미늄 스피드 롤업도어 시공 사진"></div><div class="case-overlay"></div><div class="case-info"><div class="case-label">스피드도어 / 알루미늄 스피드 롤업도어</div><div class="case-title">시화OO현장</div><div class="case-meta">2025</div></div></a>
+<!--CASES:END-->
     </div>
   </div>
 </section>
@@ -668,9 +679,9 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
           </svg>
         </div>
         <div class="value-num">04</div>
-        <div class="value-title">전국 대응</div>
+        <div class="value-title">준공 서류 일괄 제공</div>
         <hr>
-        <div class="value-text">전국 어디든 셔터 설치가 필요한 현장으로 직접 방문해 시공합니다.</div>
+        <div class="value-text">인정방화셔터는 납품확인서·품질인정서·품질관리서를 함께 제공해 준공 서류 준비가 간편합니다.</div>
       </div>
       <div class="value-card">
         <div class="strength-icon">
@@ -692,7 +703,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
         <div class="value-num">06</div>
         <div class="value-title">지속적인 품질관리</div>
         <hr>
-        <div class="value-text">원자재 검수부터 출하 전 검사까지 관리합니다.</div>
+        <div class="value-text">인수검사(원자재)·중간검사·제품검사 3단계로 출하 전까지 관리합니다.</div>
       </div>
       <div class="value-card">
         <div class="strength-icon">
@@ -837,9 +848,14 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
   .cs-badge { display: inline-flex; align-items: center; gap: 7px; padding: 11px 22px; background: var(--primary-tint); border-radius: 999px; font-size: 14.5px; font-weight: 700; color: var(--primary); }
   .cs-badge::before { content: '✓'; font-weight: 800; }
   @media (max-width: 600px) { .cs-badge { font-size: 13px; padding: 9px 16px; } }
-  .cases-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 48px; }
+  .cases-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 48px; }
+  a.cs-stat { text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+  a.cs-stat:hover { border-color: var(--primary); transform: translateY(-3px); }
+  .cs-num small { font-size: 16px; font-weight: 700; margin-left: 2px; }
+  .cs-sub { font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+  @media (max-width: 900px) { .cases-stats { grid-template-columns: repeat(2, 1fr); } }
   .cs-stat { text-align: center; padding: 30px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
-  .cs-ic { font-size: 32px; margin-bottom: 12px; line-height: 1; }
+  .cs-ic { width: 36px; height: 36px; margin: 0 auto 12px; color: var(--primary); } .cs-ic svg { width: 100%; height: 100%; }
   .cs-num { font-size: 38px; font-weight: 800; color: var(--primary); letter-spacing: -0.02em; line-height: 1; }
   .cs-label { font-size: 14px; color: var(--text-muted); margin-top: 10px; font-weight: 600; }
   @media (max-width: 600px) { .cases-stats { gap: 10px; } .cs-num { font-size: 28px; } .cs-stat { padding: 22px 12px; } }
@@ -924,12 +940,12 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 <footer>
   <div class="container footer-inner">
     <div>© 2026 (주)경원에스아이 · 대표 신명희 · 사업자등록번호 727-81-02039</div>
-    <div><span class="preview-tag">PREVIEW v3</span></div>
+    <div>경기도 화성시 송산면 송산포도로 676-20 · 031-8055-8458</div>
   </div>
 </footer>
 
 <script>
-// 메인페이지 시공사례 동적 로딩 (최대 4건)
+// 메인페이지 시공사례: HTML에 미리 넣은 사례를 먼저 보여주고, GitHub에서 최신 목록을 받으면 갱신 (최대 4건)
 const REPO_OWNER = 'kwsys-admin';
 const REPO_NAME = 'kwsys-website';
 const CASES_PATH = '_data/cases';
@@ -974,7 +990,10 @@ async function loadMainCases() {
     }
 
     // 시공년도 내림차순, 같으면 제목순
+    const prio = p => (p === '철재방화셔터' || p === '방화스크린셔터') ? 0 : 1;
     featured.sort((a, b) => {
+      const pd = prio(a.product) - prio(b.product);
+      if (pd !== 0) return pd;
       const yearDiff = (b.year || 0) - (a.year || 0);
       if (yearDiff !== 0) return yearDiff;
       return (a.title || '').localeCompare(b.title || '');
@@ -988,14 +1007,7 @@ async function loadMainCases() {
   }
 }
 
-function renderMainEmpty() {
-  mainCasesGrid.innerHTML = `
-    <div style="grid-column: 1/-1; grid-row: 1/3; text-align: center; padding: 80px 20px; color: var(--text-muted); border: 1px dashed var(--border); border-radius: 12px;">
-      <p style="font-size: 18px; font-weight: 600; color: var(--text); margin-bottom: 8px;">시공사례 준비 중입니다</p>
-      <p style="font-size: 14px;">현재 시공사례를 정리하여 등록하고 있습니다.</p>
-    </div>
-  `;
-}
+function renderMainEmpty() { /* 실패 시 HTML에 미리 들어간 사례 유지 */ }
 
 function escapeHtmlMain(text) {
   const div = document.createElement('div');

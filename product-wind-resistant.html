@@ -256,7 +256,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 /* Product detail page ================================================== */
 .detail-hero { padding: 140px 0 60px; }
 .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-.detail-image { aspect-ratio: 4/3; background-image: url('images/wind-resistant.png'); background-size: cover; background-position: center; border-radius: 16px; position: relative; }
+.detail-image { aspect-ratio: 4/3; background-image: url('images/wind-resistant.webp'); background-size: cover; background-position: center; border-radius: 16px; position: relative; }
 .detail-image-label { font-size: 10px; color: var(--text-light); letter-spacing: 0.15em; text-transform: uppercase; }
 .detail-content h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.1; margin: 12px 0 20px; }
 .detail-content p.lead { font-size: 17px; color: var(--text-muted); line-height: 1.7; margin-bottom: 32px; }
@@ -564,7 +564,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
         <div class="detail-image">
           <div class="kict-overlay">
             <div class="kict-overlay-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1111 8H2m10.59 11.41A2 2 0 1014 16H2m15.73-8.27A2.5 2.5 0 1119.5 12H2"/></svg></div>
-            <div class="kict-overlay-text"><strong>내풍압 시험성적서</strong><span>45m/sec 성능</span></div>
+            <div class="kict-overlay-text"><strong>제조사 시험성적서</strong><span>내풍압 45m/sec</span></div>
           </div>
         </div>
         <div class="hero-mini-badges">
@@ -581,7 +581,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
         <p class="lead">경원에스아이는 현장 조건과 풍압 기준을 검토하여, 내풍압 성능이 필요한 산업시설에 적합한 셔터를 제안하고 설치·시공까지 지원합니다.</p>
         <ul class="hero-checklist">
           <li>AL 6063 T5 이중압출 + 윈드락 체결</li>
-          <li>내풍압 성능 45m/sec 시험성적서 보유</li>
+          <li>내풍압 성능 45m/sec 제조사 시험성적서 보유 제품</li>
           <li>셔터 폭 최대 12m까지 설치 가능</li>
           <li>대형창고·기계반입실·발전소 등 적용</li>
         </ul>
@@ -630,7 +630,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
     <div class="lineup-items">
       <article id="al-wind" class="lineup-item" style="background: white; border: 1px solid var(--border); border-radius: 18px; padding: 40px;">
         <div style="margin: -40px -40px 28px; border-radius: 18px 18px 0 0; overflow: hidden; aspect-ratio: 21/8; background: var(--surface);">
-          <img src="images/al-wind.png" alt="AL 내풍압셔터" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          <img src="images/al-wind.webp" alt="AL 내풍압셔터" style="width: 100%; height: 100%; object-fit: cover; display: block;">
         </div>
         <div style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 20px;">
           <span style="flex-shrink: 0; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: var(--primary); color: white; border-radius: 12px; font-size: 18px; font-weight: 800;">01</span>
@@ -677,7 +677,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 
       <article id="al-insulated-wind" class="lineup-item" style="background: white; border: 1px solid var(--border); border-radius: 18px; padding: 40px; display: none;">
         <div style="margin: -40px -40px 28px; border-radius: 18px 18px 0 0; overflow: hidden; aspect-ratio: 21/8; background: var(--surface);">
-          <img src="images/al-insulated-wind.png" alt="AL 단열 내풍압셔터" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          <img src="images/al-insulated-wind.webp" alt="AL 단열 내풍압셔터" style="width: 100%; height: 100%; object-fit: cover; display: block;">
         </div>
         <div style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 20px;">
           <span style="flex-shrink: 0; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: var(--primary); color: white; border-radius: 12px; font-size: 18px; font-weight: 800;">02</span>
@@ -751,7 +751,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 </section>
 
 <!-- 시공 사례 섹션 (GitHub _data/cases 연동) -->
-<section class="padded" id="cases-section" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); display: none;">
+<section class="padded" id="cases-section" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
   <div class="container">
     <div class="section-header">
       <div>
@@ -761,7 +761,12 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       </div>
       <a href="cases.html?product=내풍압셔터" class="section-link">전체 시공사례 보기 →</a>
     </div>
-    <div class="proj-grid" id="product-cases"></div>
+    <div class="proj-grid" id="product-cases"><!--CASES:START-->
+<a href="cases.html?product=내풍압셔터" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/내풍압-화성.jpg'); background-size: cover; background-position: center;" role="img" aria-label="화성OO현장 내풍압셔터 시공 사진"></div><div class="proj-info"><strong>화성OO현장</strong><span>AL내풍압셔터 · 2025</span></div></a>
+<a href="cases.html?product=내풍압셔터" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/내풍압-안산.jpg'); background-size: cover; background-position: center;" role="img" aria-label="안산OO현장 내풍압셔터 시공 사진"></div><div class="proj-info"><strong>안산OO현장</strong><span>2025</span></div></a>
+<a href="cases.html?product=내풍압셔터" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/내풍압-전주.jpg'); background-size: cover; background-position: center;" role="img" aria-label="전주OO현장 내풍압셔터 시공 사진"></div><div class="proj-info"><strong>전주OO현장</strong><span>AL내풍압셔터 · 2025</span></div></a>
+<a href="cases.html?product=내풍압셔터" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/내풍압-화성1.jpg'); background-size: cover; background-position: center;" role="img" aria-label="화성OO현장 내풍압셔터 시공 사진"></div><div class="proj-info"><strong>화성OO현장</strong><span>AL단열내풍압셔터 · 2025</span></div></a>
+<!--CASES:END--></div>
   </div>
 </section>
 
@@ -811,11 +816,12 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       <h2 class="section-title">자주 묻는 질문</h2>
     </div>
     <div class="faq-list">
-      <details open><summary>견적은 어떻게 받을 수 있나요?</summary><p>전화(031-8055-8458) 또는 홈페이지 문의를 통해 요청해 주시면 됩니다. 도면이나 현장 정보를 보내주시면 검토 후 견적서를 전달해 드립니다.</p></details>
-      <details><summary>견적은 얼마나 걸리나요?</summary><p>문의 접수 후 담당자가 내용을 검토한 뒤 순차적으로 회신드립니다. 도면 검토가 필요하거나 현장 규모가 큰 경우에는 견적 산출에 추가 시간이 소요될 수 있습니다.</p></details>
-      <details><summary>전국 시공이 가능한가요?</summary><p>네, 가능합니다. 전국 모든 지역의 현장에 시공 서비스를 제공하고 있으며, 현장 여건에 맞는 제품 선정 및 시공을 지원해 드립니다.</p></details>
-      <details><summary>도면이 없어도 견적이 가능한가요?</summary><p>네, 가능합니다. 제품 규격(가로 × 세로 사이즈)과 설치 위치 등 기본 정보만으로도 대략적인 견적 안내가 가능합니다.</p></details>
-      <details><summary>사이즈를 모르는데 실측 후 견적을 받을 수 있나요?</summary><p>계약 전 실측만을 위한 방문은 진행하지 않고 있습니다. 기본적인 현장 정보 또는 예상 규격을 기준으로 우선 견적을 안내해 드리며, 계약 체결 후 정확한 실측을 진행하여 최종 제작 및 시공을 진행합니다.</p></details>
+      <details open><summary>내풍압셔터는 어떤 현장에 사용하나요?</summary><p>해안가, 고층 건물, 강풍 지역 등 풍압에 대한 저항이 필요한 곳에 사용합니다.</p></details>
+      <details><summary>일반 전동셔터와 차이점은 무엇인가요?</summary><p>슬랫 구조와 가이드레일을 보강하여 강풍에 대한 내구성을 높인 제품입니다.</p></details>
+      <details><summary>태풍 지역에도 사용할 수 있나요?</summary><p>네. 제조사가 내풍압 45m/sec 시험성적서를 보유한 제품으로, 현장 설계 풍압 기준을 검토한 뒤 적용합니다.</p></details>
+      <details><summary>설치 가능한 크기는 어느 정도인가요?</summary><p>셔터 폭 최대 12m까지 설치 가능합니다. 다만 설치 환경과 풍압 조건에 따라 달라지므로 현장별 검토가 필요합니다.</p></details>
+      <details><summary>단열 사양도 적용 가능한가요?</summary><p>제품 모델에 따라 적용 가능합니다.</p></details>
+      <details><summary>견적은 어떻게 받을 수 있나요?</summary><p>전화(031-8055-8458) 또는 홈페이지 문의를 통해 요청해 주시면 됩니다. 도면이나 현장 정보를 보내주시면 검토 후 견적서를 전달해 드립니다.</p></details>
     </div>
     <div style="text-align: center; margin-top: 44px;">
       <a href="faq.html#faq-wind" style="display: inline-block; padding: 15px 30px; border: 1.5px solid var(--primary); color: var(--primary); border-radius: 8px; font-weight: 700; font-size: 14.5px; text-decoration: none;">내풍압셔터 제품별 자주 묻는 질문 보러가기 →</a>
@@ -841,7 +847,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 <footer>
   <div class="container footer-inner">
     <div>© 2026 (주)경원에스아이 · 대표 신명희 · 사업자등록번호 727-81-02039</div>
-    <div><span class="preview-tag">PREVIEW v3</span></div>
+    <div>경기도 화성시 송산면 송산포도로 676-20 · 031-8055-8458</div>
   </div>
 </footer>
 

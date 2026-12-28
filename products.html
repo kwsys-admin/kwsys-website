@@ -175,18 +175,16 @@ nav {
 
 /* Products page - 메인 배너 (컨테이너 안에 적정 사이즈로) */
 .products-banner {
-  padding: 32px 24px 8px;
+  padding: 100px 24px 8px;
 }
-.products-banner img {
-  width: 100%;
-  max-width: 1280px;
-  display: block;
-  margin: 0 auto;
-  border-radius: 16px;
-}
+.pb-inner { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.35fr; align-items: center; gap: 32px; background: linear-gradient(90deg,#fff 0%,#f8fafc 100%); border-radius: 16px; overflow: hidden; border: 1px solid var(--border); }
+.pb-text { padding: 40px 0 40px 40px; }
+.pb-photo img { width: 100%; height: 100%; max-height: 380px; object-fit: cover; display: block; }
+.pg-split-title { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 18px; }
 @media (max-width: 768px) {
-  .products-banner { padding: 16px 16px 0; }
-  .products-banner img { border-radius: 10px; }
+  .products-banner { padding: 84px 16px 0; }
+  .pb-inner { grid-template-columns: 1fr; gap: 0; }
+  .pb-text { padding: 28px 22px 20px; }
 }
 
 /* Cases ================================================================ */
@@ -406,6 +404,18 @@ html { scroll-behavior: smooth; }
 
   .strength-icon { color: var(--primary); margin-bottom: 24px; display: flex; align-items: center; justify-content: flex-start; }
   .strength-icon svg { width: 44px; height: 44px; stroke: currentColor; }
+.prod-h1 { font-size: clamp(30px, 4vw, 44px); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 12px; }
+.prod-lead { font-size: 17px; color: var(--text-muted); line-height: 1.7; margin-bottom: 28px; }
+.prod-split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.prod-split-box { border: 1px solid var(--border); border-radius: 14px; padding: 24px 26px; background: white; }
+.prod-split-tag { display: inline-block; font-size: 13px; font-weight: 800; color: white; background: var(--primary); padding: 5px 12px; border-radius: 100px; margin-bottom: 14px; }
+.prod-split-tag.alt { background: #475569; }
+.prod-split-box ul { list-style: none; padding: 0; margin: 0; }
+.prod-split-box li { font-size: 15px; line-height: 1.6; padding: 7px 0; border-bottom: 1px dashed var(--border); color: var(--text-muted); }
+.prod-split-box li:last-child { border-bottom: 0; }
+.prod-split-box a { color: var(--text); font-weight: 700; text-decoration: none; }
+.prod-split-box a:hover { color: var(--primary); }
+@media (max-width: 768px) { .prod-split { grid-template-columns: 1fr; } }
 </style>
 <meta name="description" content="(주)경원에스아이 제품소개 — 자체 제조·시공하는 철재방화셔터·방화스크린셔터와 시공 품목인 전동셔터·스피드도어·내풍압셔터·오버헤드도어·특수도어.">
 <link rel="canonical" href="https://kwsi.co.kr/products.html">
@@ -434,7 +444,40 @@ html { scroll-behavior: smooth; }
 </nav>
 
 <section class="products-banner">
-  <img src="images/products-hero.png" alt="PRODUCTS / 제품소개 - 현장의 모든 요구를 해결하는 7종 라인업. 방화셔터부터 산업용 도어까지, 다양한 제품과 맞춤 솔루션을 제공합니다.">
+  <div class="pb-inner">
+    <div class="pb-text">
+      <div class="section-eyebrow">PRODUCTS / 제품소개</div>
+      <h1 class="prod-h1">방화셔터 제조부터<br>산업용 셔터·도어 시공까지</h1>
+      <p class="prod-lead">인정방화셔터는 직접 제조·시공하고, 산업용 셔터·도어는 현장 조건에 맞춰 시공합니다.</p>
+    </div>
+    <div class="pb-photo"><img src="images/products-hero-photo.webp" alt="물류센터에 설치된 산업용 셔터와 스피드도어"></div>
+  </div>
+</section>
+
+<section class="padded prod-intro" style="padding-bottom: 0;">
+  <div class="container">
+    <h2 class="pg-split-title">제조·시공 품목과 시공 품목</h2>
+    <div class="prod-split">
+      <div class="prod-split-box">
+        <div class="prod-split-tag">제조 + 시공</div>
+        <ul>
+          <li><a href="product-fire-shutter.html">철재방화셔터</a> (KW-237 · KW-714)</li>
+          <li><a href="product-fire-screen.html">방화스크린셔터</a> (KW-124 · KW-503)</li>
+          <li><a href="guide-large-opening.html">대형 방화스크린셔터</a> (KW12-8)</li>
+          <li><a href="guide-explosion-proof.html">철재방폭방화셔터</a> (방폭모터 사양)</li>
+        </ul>
+      </div>
+      <div class="prod-split-box">
+        <div class="prod-split-tag alt">시공</div>
+        <ul>
+          <li><a href="product-electric.html">전동셔터</a> (AL전동 · AL단열 · 철재전동 · 스텐파이프)</li>
+          <li><a href="product-wind-resistant.html">내풍압셔터</a> · <a href="product-speed-door.html">스피드도어</a> · <a href="product-overhead-door.html">오버헤드도어</a></li>
+          <li><a href="product-special-door.html">스틸 단열 방화셔터</a> · 방폭셔터 · 방화문</li>
+          <li>롤업도어 · 웨이브셔터 · 수소방폭 웨이브셔터 · 도크씰</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="padded" style="border-bottom: 1px solid var(--border);">
@@ -481,7 +524,7 @@ html { scroll-behavior: smooth; }
     </div>
     <div class="product-grid" style="grid-template-columns: repeat(2, 1fr);">
       <a href="product-fire-shutter.html" class="product-card" id="card-fire-shutter">
-        <div class="product-thumb"><img src="images/fire-shutter.png" alt="철재방화셔터" loading="lazy"></div>
+        <div class="product-thumb"><img src="images/fire-shutter.webp" alt="철재방화셔터" loading="lazy"></div>
         <div class="product-num">01 / 방화셔터</div>
         <div class="product-name">철재방화셔터</div>
         <div class="product-keywords"><span class="product-keyword-badge">인정 제품</span><span class="product-keyword-badge">방화구획</span><span class="product-keyword-badge">방폭모터 옵션</span></div>
@@ -489,7 +532,7 @@ html { scroll-behavior: smooth; }
         <div class="product-arrow">→</div>
       </a>
       <a href="product-fire-screen.html" class="product-card" id="card-fire-screen">
-        <div class="product-thumb"><img src="images/fire-screen.png" alt="방화스크린셔터" loading="lazy"></div>
+        <div class="product-thumb"><img src="images/fire-screen.webp" alt="방화스크린셔터" loading="lazy"></div>
         <div class="product-num">02 / 방화셔터</div>
         <div class="product-name">방화스크린셔터</div>
         <div class="product-keywords"><span class="product-keyword-badge">인정 제품</span><span class="product-keyword-badge">방화구획</span><span class="product-keyword-badge">대형개구부</span></div>
@@ -511,7 +554,7 @@ html { scroll-behavior: smooth; }
     </div>
     <div class="product-grid" style="grid-template-columns: repeat(2, 1fr);">
       <a href="product-electric.html" class="product-card" id="card-electric">
-        <div class="product-thumb"><img src="images/electric.png" alt="전동셔터" loading="lazy"></div>
+        <div class="product-thumb"><img src="images/electric.webp" alt="전동셔터" loading="lazy"></div>
         <div class="product-num">03 / 셔터</div>
         <div class="product-name">전동셔터</div>
         <div class="product-keywords"><span class="product-keyword-badge">자동제어</span><span class="product-keyword-badge">출입 보안</span><span class="product-keyword-badge">방폭모터 옵션</span></div>
@@ -519,7 +562,7 @@ html { scroll-behavior: smooth; }
         <div class="product-arrow">→</div>
       </a>
       <a href="product-wind-resistant.html" class="product-card" id="card-wind">
-        <div class="product-thumb"><img src="images/wind-resistant.png" alt="내풍압셔터" loading="lazy"></div>
+        <div class="product-thumb"><img src="images/wind-resistant.webp" alt="내풍압셔터" loading="lazy"></div>
         <div class="product-num">04 / 셔터</div>
         <div class="product-name">내풍압셔터</div>
         <div class="product-keywords"><span class="product-keyword-badge">강풍대응</span><span class="product-keyword-badge">고강성</span><span class="product-keyword-badge">단열</span></div>
@@ -541,7 +584,7 @@ html { scroll-behavior: smooth; }
     </div>
     <div class="product-grid" style="grid-template-columns: repeat(2, 1fr);">
       <a href="product-speed-door.html" class="product-card" id="card-speed">
-        <div class="product-thumb"><img src="images/speed-door.png" alt="스피드도어" loading="lazy"></div>
+        <div class="product-thumb"><img src="images/speed-door.webp" alt="스피드도어" loading="lazy"></div>
         <div class="product-num">05 / 도어</div>
         <div class="product-name">스피드도어</div>
         <div class="product-keywords"><span class="product-keyword-badge">고속개폐</span><span class="product-keyword-badge">작업 효율</span><span class="product-keyword-badge">물류 환경</span></div>
@@ -549,7 +592,7 @@ html { scroll-behavior: smooth; }
         <div class="product-arrow">→</div>
       </a>
       <a href="product-overhead-door.html" class="product-card" id="card-overhead">
-        <div class="product-thumb"><img src="images/overhead-door.png" alt="오버헤드도어" loading="lazy"></div>
+        <div class="product-thumb"><img src="images/overhead-door.webp" alt="오버헤드도어" loading="lazy"></div>
         <div class="product-num">06 / 도어</div>
         <div class="product-name">오버헤드도어</div>
         <div class="product-keywords"><span class="product-keyword-badge">산업용</span><span class="product-keyword-badge">공간활용</span></div>
@@ -611,9 +654,9 @@ html { scroll-behavior: smooth; }
           </svg>
         </div>
         <div class="value-num">04</div>
-        <div class="value-title">전국 대응</div>
+        <div class="value-title">준공 서류 일괄 제공</div>
         <hr>
-        <div class="value-text">전국 어디든 셔터 설치가 필요한 현장으로 직접 방문해 시공합니다.</div>
+        <div class="value-text">인정방화셔터는 납품확인서·품질인정서·품질관리서를 함께 제공해 준공 서류 준비가 간편합니다.</div>
       </div>
       <div class="value-card">
         <div class="strength-icon">
@@ -668,7 +711,7 @@ html { scroll-behavior: smooth; }
 <footer>
   <div class="container footer-inner">
     <div>© 2026 (주)경원에스아이 · 대표 신명희 · 사업자등록번호 727-81-02039</div>
-    <div><span class="preview-tag">PREVIEW v3</span></div>
+    <div>경기도 화성시 송산면 송산포도로 676-20 · 031-8055-8458</div>
   </div>
 </footer>
 

@@ -256,7 +256,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 /* Product detail page ================================================== */
 .detail-hero { padding: 140px 0 60px; }
 .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-.detail-image { aspect-ratio: 4/3; background-image: url('images/overhead-door.png'); background-size: cover; background-position: center; border-radius: 16px; position: relative; }
+.detail-image { aspect-ratio: 4/3; background-image: url('images/overhead-door.webp'); background-size: cover; background-position: center; border-radius: 16px; position: relative; }
 .detail-image-label { font-size: 10px; color: var(--text-light); letter-spacing: 0.15em; text-transform: uppercase; }
 .detail-content h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.1; margin: 12px 0 20px; }
 .detail-content p.lead { font-size: 17px; color: var(--text-muted); line-height: 1.7; margin-bottom: 32px; }
@@ -530,7 +530,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
         <div class="detail-image">
           <div class="kict-overlay">
             <div class="kict-overlay-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 00-5 0v11.26a4.5 4.5 0 105 0z"/></svg></div>
-            <div class="kict-overlay-text"><strong>단열 시험성적서</strong><span>0.51 W·㎡k</span></div>
+            <div class="kict-overlay-text"><strong>제조사 단열 시험성적서</strong><span>0.51 W/㎡·K</span></div>
           </div>
         </div>
         <div class="hero-mini-badges">
@@ -547,7 +547,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
         <p class="lead">경원에스아이는 산업시설의 출입 동선과 개구부 조건을 검토하여, 현장에 적합한 오버헤드도어를 제안하고 설치·시공까지 지원합니다.</p>
         <ul class="hero-checklist">
           <li>우레탄 충진 단열 판넬로 내구성·외관 우수</li>
-          <li>단열 성능 0.51 W·㎡k 시험성적서 보유</li>
+          <li>단열 성능 0.51 W/㎡·K (제조사 시험성적서 보유 제품)</li>
           <li>STANDARD·VERTICAL·HIGH-LIFT 3가지 형태</li>
           <li>대형 공장·물류센터·소방서 등 적용</li>
         </ul>
@@ -671,7 +671,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       <p style="margin-top: 14px; font-size: 16px; color: var(--text-muted); line-height: 1.7; max-width: 720px;">개구부 상부 공간과 천장 높이에 따라 작동 방식을 선택할 수 있습니다. 버티컬은 곡선 없이 천장까지 수직으로 적재되고, 하이리프트는 상단에서 곡선으로 꺾여 천장 아래 수평으로 적재됩니다.</p>
     </div>
     <div style="border-radius: 16px; overflow: hidden; border: 1px solid var(--border); background: #000;">
-      <video controls autoplay muted loop playsinline preload="metadata" style="width: 100%; display: block;" poster="images/overhead-door.png">
+      <video controls autoplay muted loop playsinline preload="metadata" style="width: 100%; display: block;" poster="images/overhead-door.webp">
         <source src="videos/overhead-comparison.mp4" type="video/mp4">
         브라우저가 영상을 지원하지 않습니다.
       </video>
@@ -735,7 +735,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 </section>
 
 <!-- 시공 사례 섹션 (GitHub _data/cases 연동) -->
-<section class="padded" id="cases-section" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); display: none;">
+<section class="padded" id="cases-section" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
   <div class="container">
     <div class="section-header">
       <div>
@@ -745,7 +745,12 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       </div>
       <a href="cases.html?product=오버헤드도어" class="section-link">전체 시공사례 보기 →</a>
     </div>
-    <div class="proj-grid" id="product-cases"></div>
+    <div class="proj-grid" id="product-cases"><!--CASES:START-->
+<a href="cases.html?product=오버헤드도어" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/오버헤드도어-안성.jpg'); background-size: cover; background-position: center;" role="img" aria-label="안성OO공장 오버헤드도어 시공 사진"></div><div class="proj-info"><strong>안성OO공장</strong><span>2025</span></div></a>
+<a href="cases.html?product=오버헤드도어" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/오버헤드도어-경기1.jpg'); background-size: cover; background-position: center;" role="img" aria-label="경기OO공장 오버헤드도어 시공 사진"></div><div class="proj-info"><strong>경기OO공장</strong><span>2025</span></div></a>
+<a href="cases.html?product=오버헤드도어" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/오버헤드도어-경기.jpg'); background-size: cover; background-position: center;" role="img" aria-label="경기OO공장 오버헤드도어 시공 사진"></div><div class="proj-info"><strong>경기OO공장</strong><span>2025</span></div></a>
+<a href="cases.html?product=오버헤드도어" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/오버헤드도어-경기2.jpg'); background-size: cover; background-position: center;" role="img" aria-label="경기OO현장 오버헤드도어 시공 사진"></div><div class="proj-info"><strong>경기OO현장</strong><span>2025</span></div></a>
+<!--CASES:END--></div>
   </div>
 </section>
 
@@ -795,11 +800,12 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       <h2 class="section-title">자주 묻는 질문</h2>
     </div>
     <div class="faq-list">
-      <details open><summary>견적은 어떻게 받을 수 있나요?</summary><p>전화(031-8055-8458) 또는 홈페이지 문의를 통해 요청해 주시면 됩니다. 도면이나 현장 정보를 보내주시면 검토 후 견적서를 전달해 드립니다.</p></details>
-      <details><summary>견적은 얼마나 걸리나요?</summary><p>문의 접수 후 담당자가 내용을 검토한 뒤 순차적으로 회신드립니다. 도면 검토가 필요하거나 현장 규모가 큰 경우에는 견적 산출에 추가 시간이 소요될 수 있습니다.</p></details>
-      <details><summary>전국 시공이 가능한가요?</summary><p>네, 가능합니다. 전국 모든 지역의 현장에 시공 서비스를 제공하고 있으며, 현장 여건에 맞는 제품 선정 및 시공을 지원해 드립니다.</p></details>
-      <details><summary>도면이 없어도 견적이 가능한가요?</summary><p>네, 가능합니다. 제품 규격(가로 × 세로 사이즈)과 설치 위치 등 기본 정보만으로도 대략적인 견적 안내가 가능합니다.</p></details>
-      <details><summary>사이즈를 모르는데 실측 후 견적을 받을 수 있나요?</summary><p>계약 전 실측만을 위한 방문은 진행하지 않고 있습니다. 기본적인 현장 정보 또는 예상 규격을 기준으로 우선 견적을 안내해 드리며, 계약 체결 후 정확한 실측을 진행하여 최종 제작 및 시공을 진행합니다.</p></details>
+      <details open><summary>오버헤드도어는 어디에 적합한가요?</summary><p>물류센터, 공장, 하역장, 창고 등 대형 출입구에 적합합니다.</p></details>
+      <details><summary>버티컬 타입과 하이리프트 타입 차이는 무엇인가요?</summary><p>버티컬은 수직 상승 방식이며, 하이리프트는 일정 구간 상승 후 천장 방향으로 이동하는 방식입니다.</p></details>
+      <details><summary>단열 패널 적용이 가능한가요?</summary><p>가능합니다. 단열 성능이 필요한 현장에 적합한 패널 사양을 제공합니다.</p></details>
+      <details><summary>정전 시 수동 개폐가 가능한가요?</summary><p>수동 체인 또는 비상 개폐장치를 통해 조작 가능합니다.</p></details>
+      <details><summary>유지보수 주기는 어떻게 되나요?</summary><p>스프링, 와이어, 롤러 등 주요 부품의 정기 점검을 권장합니다.</p></details>
+      <details><summary>견적은 어떻게 받을 수 있나요?</summary><p>전화(031-8055-8458) 또는 홈페이지 문의를 통해 요청해 주시면 됩니다. 도면이나 현장 정보를 보내주시면 검토 후 견적서를 전달해 드립니다.</p></details>
     </div>
     <div style="text-align: center; margin-top: 44px;">
       <a href="faq.html#faq-overhead" style="display: inline-block; padding: 15px 30px; border: 1.5px solid var(--primary); color: var(--primary); border-radius: 8px; font-weight: 700; font-size: 14.5px; text-decoration: none;">오버헤드도어 제품별 자주 묻는 질문 보러가기 →</a>
@@ -825,7 +831,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 <footer>
   <div class="container footer-inner">
     <div>© 2026 (주)경원에스아이 · 대표 신명희 · 사업자등록번호 727-81-02039</div>
-    <div><span class="preview-tag">PREVIEW v3</span></div>
+    <div>경기도 화성시 송산면 송산포도로 676-20 · 031-8055-8458</div>
   </div>
 </footer>
 

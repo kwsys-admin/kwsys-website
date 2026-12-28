@@ -256,7 +256,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 /* Product detail page ================================================== */
 .detail-hero { padding: 140px 0 60px; }
 .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-.detail-image { aspect-ratio: 4/3; background-image: url('images/speed-door.png'); background-size: cover; background-position: center; border-radius: 16px; position: relative; }
+.detail-image { aspect-ratio: 4/3; background-image: url('images/speed-door.webp'); background-size: cover; background-position: center; border-radius: 16px; position: relative; }
 .detail-image-label { font-size: 10px; color: var(--text-light); letter-spacing: 0.15em; text-transform: uppercase; }
 .detail-content h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.1; margin: 12px 0 20px; }
 .detail-content p.lead { font-size: 17px; color: var(--text-muted); line-height: 1.7; margin-bottom: 32px; }
@@ -573,7 +573,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
           <tr><th>슬랫 재질</th><td>AL 6063-T5 이중 압출</td></tr>
           <tr><th>개폐 속도</th><td>150~300mm/sec (최대 1,000mm/sec)</td></tr>
           <tr><th>최대 설치 폭</th><td>12m</td></tr>
-          <tr><th>내풍압 성능</th><td>45m/sec 시험성적서 보유</td></tr>
+          <tr><th>내풍압 성능</th><td>45m/sec (제조사 시험성적서)</td></tr>
           <tr><th>작동 방식</th><td>전동식 / 비상 시 수동 개폐</td></tr>
         </table>
       </div>
@@ -614,7 +614,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
     <!-- 제품 1 -->
     <div id="al-rollup" class="speed-panel" style="background: white; border: 1px solid var(--border); border-radius: 18px; padding: 40px;">
       <div style="margin: -40px -40px 28px; border-radius: 18px 18px 0 0; overflow: hidden; aspect-ratio: 21/8; background: var(--surface);">
-        <img src="images/speed-door-al.png" alt="알루미늄 스피드 롤업 도어" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        <img src="images/speed-door-al.webp" alt="알루미늄 스피드 롤업 도어" style="width: 100%; height: 100%; object-fit: cover; display: block;">
       </div>
       <div style="display: flex; align-items: flex-start; gap: 18px; margin-bottom: 20px;">
         <span style="flex-shrink: 0; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: var(--primary); color: white; border-radius: 12px; font-size: 18px; font-weight: 800;">01</span>
@@ -631,7 +631,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
         <span style="padding: 6px 14px; background: var(--primary-tint); color: var(--primary); border-radius: 100px; font-size: 13px; font-weight: 700;">내구성</span>
       </div>
 
-      <p style="font-size: 15px; color: var(--text-muted); line-height: 1.8; margin-bottom: 28px;">AL 6063-T5 알루미늄 이중 압출 슬랫 구조로 제작되어 내구성이 우수하며, 부식과 마모에 강한 제품입니다. 기본 개폐 속도는 150~300mm/sec이며, 발주처 요구에 따라 최대 1,000mm/sec까지 설계 가능합니다. 최대 폭 12m까지 설치 가능하며, 풍속 45m/sec 성능 성적서를 보유하고 있습니다.</p>
+      <p style="font-size: 15px; color: var(--text-muted); line-height: 1.8; margin-bottom: 28px;">AL 6063-T5 알루미늄 이중 압출 슬랫 구조로 제작되어 내구성이 우수하며, 부식과 마모에 강한 제품입니다. 기본 개폐 속도는 150~300mm/sec이며, 발주처 요구에 따라 최대 1,000mm/sec까지 설계 가능합니다. 최대 폭 12m까지 설치 가능하며, 제조사가 풍속 45m/sec 성능 시험성적서를 보유한 제품입니다.</p>
 
       <div style="display: grid; grid-template-columns: 1.3fr 1fr; gap: 36px;">
         <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px 26px;">
@@ -753,7 +753,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 </section>
 
 <!-- 시공 사례 섹션 (GitHub _data/cases 연동) -->
-<section class="padded" id="cases-section" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); display: none;">
+<section class="padded" id="cases-section" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
   <div class="container">
     <div class="section-header">
       <div>
@@ -763,7 +763,12 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       </div>
       <a href="cases.html?product=스피드도어" class="section-link">전체 시공사례 보기 →</a>
     </div>
-    <div class="proj-grid" id="product-cases"></div>
+    <div class="proj-grid" id="product-cases"><!--CASES:START-->
+<a href="cases.html?product=스피드도어" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/스피드도어_군포.jpg'); background-size: cover; background-position: center;" role="img" aria-label="군포OO현장 스피드도어 시공 사진"></div><div class="proj-info"><strong>군포OO현장</strong><span>자중형 스피드도어 · 2025</span></div></a>
+<a href="cases.html?product=스피드도어" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/롤업도어_시화.jpg'); background-size: cover; background-position: center;" role="img" aria-label="시화OO현장 스피드도어 시공 사진"></div><div class="proj-info"><strong>시화OO현장</strong><span>알루미늄 스피드 롤업도어 · 2025</span></div></a>
+<a href="cases.html?product=스피드도어" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/롤업도어.jpg'); background-size: cover; background-position: center;" role="img" aria-label="경기OO현장 스피드도어 시공 사진"></div><div class="proj-info"><strong>경기OO현장</strong><span>알루미늄 스피드 롤업도어 · 2025</span></div></a>
+<a href="cases.html?product=스피드도어" class="proj-card" style="text-decoration:none;color:inherit"><div class="proj-image" style="background-image: url('/images/uploads/롤업도어_군산.jpg'); background-size: cover; background-position: center;" role="img" aria-label="군산OO현장 스피드도어 시공 사진"></div><div class="proj-info"><strong>군산OO현장</strong><span>알루미늄 스피드 롤업도어 · 2025</span></div></a>
+<!--CASES:END--></div>
   </div>
 </section>
 
@@ -813,11 +818,12 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
       <h2 class="section-title">자주 묻는 질문</h2>
     </div>
     <div class="faq-list">
-      <details open><summary>견적은 어떻게 받을 수 있나요?</summary><p>전화(031-8055-8458) 또는 홈페이지 문의를 통해 요청해 주시면 됩니다. 도면이나 현장 정보를 보내주시면 검토 후 견적서를 전달해 드립니다.</p></details>
-      <details><summary>견적은 얼마나 걸리나요?</summary><p>문의 접수 후 담당자가 내용을 검토한 뒤 순차적으로 회신드립니다. 도면 검토가 필요하거나 현장 규모가 큰 경우에는 견적 산출에 추가 시간이 소요될 수 있습니다.</p></details>
-      <details><summary>전국 시공이 가능한가요?</summary><p>네, 가능합니다. 전국 모든 지역의 현장에 시공 서비스를 제공하고 있으며, 현장 여건에 맞는 제품 선정 및 시공을 지원해 드립니다.</p></details>
-      <details><summary>도면이 없어도 견적이 가능한가요?</summary><p>네, 가능합니다. 제품 규격(가로 × 세로 사이즈)과 설치 위치 등 기본 정보만으로도 대략적인 견적 안내가 가능합니다.</p></details>
-      <details><summary>사이즈를 모르는데 실측 후 견적을 받을 수 있나요?</summary><p>계약 전 실측만을 위한 방문은 진행하지 않고 있습니다. 기본적인 현장 정보 또는 예상 규격을 기준으로 우선 견적을 안내해 드리며, 계약 체결 후 정확한 실측을 진행하여 최종 제작 및 시공을 진행합니다.</p></details>
+      <details open><summary>스피드도어는 왜 사용하나요?</summary><p>빠른 개폐를 통해 냉난방 손실을 줄이고 물류 동선을 개선하기 위해 사용합니다.</p></details>
+      <details><summary>개폐 속도는 어느 정도인가요?</summary><p>알루미늄 스피드 롤업도어 기준 150~300mm/sec이며, 사양에 따라 최대 1,000mm/sec까지 가능합니다. 일반 전동셔터보다 훨씬 빠르게 개폐됩니다.</p></details>
+      <details><summary>차량 통행도 가능한가요?</summary><p>가능합니다. 지게차 및 물류 차량 출입구에 많이 사용됩니다.</p></details>
+      <details><summary>안전장치는 어떤 것이 있나요?</summary><p>광전센서, 안전센서, 비상정지 기능 등이 적용됩니다.</p></details>
+      <details><summary>식품공장에도 사용할 수 있나요?</summary><p>네. 식품공장, 물류센터, 클린룸 등에 많이 적용됩니다.</p></details>
+      <details><summary>견적은 어떻게 받을 수 있나요?</summary><p>전화(031-8055-8458) 또는 홈페이지 문의를 통해 요청해 주시면 됩니다. 도면이나 현장 정보를 보내주시면 검토 후 견적서를 전달해 드립니다.</p></details>
     </div>
     <div style="text-align: center; margin-top: 44px;">
       <a href="faq.html#faq-speed" style="display: inline-block; padding: 15px 30px; border: 1.5px solid var(--primary); color: var(--primary); border-radius: 8px; font-weight: 700; font-size: 14.5px; text-decoration: none;">스피드도어 제품별 자주 묻는 질문 보러가기 →</a>
@@ -843,7 +849,7 @@ footer { background: white; border-top: 1px solid var(--border); padding: 32px 0
 <footer>
   <div class="container footer-inner">
     <div>© 2026 (주)경원에스아이 · 대표 신명희 · 사업자등록번호 727-81-02039</div>
-    <div><span class="preview-tag">PREVIEW v3</span></div>
+    <div>경기도 화성시 송산면 송산포도로 676-20 · 031-8055-8458</div>
   </div>
 </footer>
 
